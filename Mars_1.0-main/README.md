@@ -1,6 +1,6 @@
 # Mars 3D Explorer — Extended Feature
 
-An interactive 3D Mars exploration extension built during a hackathon. This project adds a rich, browser-based 3D viewer and mission control UI to the original repository (upstream/parent repo: [link]) and demonstrates interactive visualization, AI-assisted content, and fast local development with Vite.
+An interactive 3D Mars exploration extension built during a hackathon. This project adds a rich, browser-based 3D viewer and mission control UI for cosmic 3D Exploration to the parent repository [Readme](https://github.com/Subhash-2910/LunaVerse) and demonstrates interactive visualization, AI-assisted content, and fast local development with Vite.
 
 **Goals:** provide an immersive Mars surface viewer, contextual information panels, and simple mission-control interactions for exploration and demos.
 
@@ -63,5 +63,13 @@ npm run preview
 - This repository is an extended 3D exploration addition made — aim was rapid prototyping and demo-ready visuals.
 - The upstream/parent repo is referenced as: [link]
 - If you enable the Gemini integration, ensure your API key is kept secret and never committed to source control.
+
+## Project Screenshots
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f3fbc5b9-bec5-4d8f-8e8f-1488d4245fa6" alt="Screenshot 1" width="48%" />
+  <img src="https://github.com/user-attachments/assets/3de6fbf2-67e5-4366-993b-37a03c2ae39a" alt="Screenshot 2" width="48%" />
+</p>
+
 
 ---
