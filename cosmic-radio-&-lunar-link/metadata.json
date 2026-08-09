@@ -1,0 +1,8 @@
+{
+  "name": "Cosmic Radio & Lunar Link",
+  "description": "A retro-futurist space exploration platform featuring AI-narrated 1950s style news, an interactive 3D lunar simulation, and a community theory lab.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
